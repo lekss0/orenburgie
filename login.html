@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Регистрация</title>
+<link rel="stylesheet" href="css/login.css">
+</head>
+
+<header class="header">
+  <div class="container">
+    <a class="logo" href="index.html">
+      <img src="img/var.jpg" alt="Логотип">
+      <span>Открой Оренбуржье</span>
+    </a>
+
+    <input type="checkbox" id="nav-toggle">
+
+    <label for="nav-toggle" class="burger" aria-label="Открыть меню">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+
+    <nav class="nav">
+      <ul>
+        <a href="index.html">Главная</a>
+        <a class="active" href="login.html">Войти</a>
+        <a href="register.html">Регистрация</a>
+        <a href="profile.html">Личный кабинет</a>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<body>
+  <form class="card" onsubmit="event.preventDefault(); alert('Отправлена');">
+    <h1>Войти в аккаунт</h1>
+    <label>Почта
+      <input type="email" name="email" placeholder="user@gmail.com" required>
+    </label>
+
+    <label>Пароль
+      <input type="password" name="password" placeholder="******" minlength="6" required>
+    </label>
+
+    <button type="submit" class="btn-main">Войти</button>
+    <a class="btn-second btn-small" href="register.html">Нет аккаунта?</a>
+  </form>
+</body>
+</html>

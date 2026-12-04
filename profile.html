@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Личный кабинет — Открой Оренбуржье</title>
+  <link rel="stylesheet" href="css/prof.css">
+</head>
+
+<body>
+  <header class="head">
+    <div class="wrap head-in">
+      <a class="logo" href="index.html">
+        <img src="img/var.jpg" alt="">
+        <span>Открой Оренбуржье</span>
+      </a>
+
+      <input class="nav-check" type="checkbox" id="nav-check">
+
+      <label class="burger" for="nav-check" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="nav">
+        <a href="index.html">Главная</a>
+        <a class="active" href="profile.html">Личный кабинет</a>
+        <a href="login.html">Выйти</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap main">
+    <div class="cols">
+
+      <section class="panel profile">
+        <h1>Профиль</h1>
+
+        <dl class="data">
+          <dt>E-mail</dt>
+          <dd>alex@orenlandmarks.ru</dd>
+
+          <dt>Имя</dt>
+          <dd>Алексей</dd>
+
+          <dt>Фамилия</dt>
+          <dd>Смирнов</dd>
+
+          <dt>Дата рождения</dt>
+          <dd>15.03.1998</dd>
+
+          <dt>Телефон</dt>
+          <dd>+7 (900) 123-45-67</dd>
+        </dl>
+      </section>
+
+      <section class="panel places">
+        <h2>Мои достопримечательности</h2>
+
+        <div class="list">
+          <article class="item">
+            <img src="img/i (1).jpeg" alt="Стела «Европа — Азия»">
+            <div class="item-info">
+              <h3>Стела «Европа — Азия»</h3>
+              <span class="state ok">Одобрено</span>
+              <p>Добавлено: 12.01.2026</p>
+              <a class="edit" href="landmark.html">Редактировать</a>
+            </div>
+          </article>
+
+          <article class="item">
+            <img src="img/i (1).jpeg" alt="Бузулукский бор">
+            <div class="item-info">
+              <h3>Бузулукский бор</h3>
+              <span class="state ok">Одобрено</span>
+              <p>Добавлено: 05.02.2026</p>
+              <a class="edit" href="landmark.html">Редактировать</a>
+            </div>
+          </article>
+
+          <article class="item">
+            <img src="img/i (1).jpeg" alt="Оренбургский краеведческий музей">
+            <div class="item-info">
+              <h3>Оренбургский краеведческий музей</h3>
+              <span class="state wait">На проверке</span>
+              <p>Добавлено: 18.02.2026</p>
+              <a class="edit" href="landmark.html">Редактировать</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+    </div>
+
+    <section class="panel add">
+      <h2>Добавить достопримечательность</h2>
+
+      <form class="form" action="#" method="post" enctype="multipart/form-data">   
+        <input id="name" name="name" type="text" required>
+
+        <label for="category">Категория</label>
+        <select id="category" name="category" required>
+          <option value="">...</option>
+          <option value="architecture">Памятники архитектуры</option>
+          <option value="nature">Природные объекты</option>
+          <option value="museum">Музеи</option>
+          <option value="history">Исторические места</option>
+          <option value="religion">Религиозные сооружения</option>
+        </select>
+
+        <label for="description">Описание</label>
+        <textarea id="description" name="description" rows="5" placeholder="напиши сюда что то..."></textarea>
+
+        <label for="image">Изображение</label>
+        <input id="image" name="image" type="file" accept="image/*" required>
+
+        <button class="btn" type="submit">Отправить на модерацию</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="register-footer">
+    <p> 2026 «Открой Оренбуржье»</p>
+  </footer>
+
+</body>
+
+</html>

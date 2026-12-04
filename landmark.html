@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Стела «Европа — Азия» — Открой Оренбуржье</title>
+  <link rel="stylesheet" href="css/landmark.css">
+</head>
+
+<body>
+  <header class="head">
+    <div class="wrap head-in">
+      <a class="logo" href="index.html">
+        <img src="img/var.jpg" alt="">
+        <span>Открой Оренбуржье</span>
+      </a>
+
+      <input class="nav-check" type="checkbox" id="nav-check">
+
+      <label class="burger" for="nav-check" aria-label="Открыть меню">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="nav">
+        <a  class="active" href="index.html">Главная</a>
+        <a href="index.html#popular-section">Популярные</a>
+        <a href="profile.html">Личный кабинет</a>
+        <a href="login.html">Войти</a>
+        <a href="index_dark.html">Тёмная тема</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap main">
+    <section class="hero">
+      <img class="photo" src="img/i (1).jpeg" alt="Стела «Европа — Азия»">
+
+      <aside class="meta">
+        <h1>Стела «Европа — Азия»</h1>
+
+        <div class="field">
+          <span class="label">Категория</span>
+          <span class="value">Памятник архитектуры</span>
+        </div>
+
+        <div class="field">
+          <span class="label">Автор публикации</span>
+          <span class="value">Анна Смирнова</span>
+        </div>
+
+        <div class="field">
+          <span class="label">Рейтинг</span>
+          <span class="value">&#x2605 &#x2605 &#x2605 &#x2605 &#x2605<small>(128 оценок)</small></span>
+        </div>
+
+        <div class="desc">
+          <p>Стела «Европа — Азия» — один из самых узнаваемых символов Оренбуржья, установленный на границе частей света. Монумент привлекает туристов со всей России и служит популярной точкой для фотографий.</p>
+        </div>
+      </aside>
+    </section>
+
+    <section class="comments">
+      <h2>Комментарии</h2>
+
+      <div class="list">
+        <article class="comment">
+          <div class="head">
+            <strong>Мария Иванова</strong>
+            <span class="date">14 января 2026</span>
+          </div>
+          <p>Очень впечатляющее место! Стоит увидеть своими глазами — особенно на закате.</p>
+        </article>
+
+        <article class="comment">
+          <div class="head">
+            <strong>Дмитрий Соколов</strong>
+            <span class="date">22 января 2026</span>
+          </div>
+          <p>Удобно добираться на машине, есть парковка. Рядом — красивые виды на степь.</p>
+        </article>
+
+        <article class="comment">
+          <div class="head">
+            <strong>Елена Кузнецова</strong>
+            <span class="date">2 февраля 2026</span>
+          </div>
+          <p>я могнлула весь персонал когда я съела 30 бургеров, мне понравилось 3 звезды</p>
+        </article>
+      </div>
+    </section>
+    
+    <section class="feedback">
+      <h2>Предложить исправление</h2>
+
+      <form class="form" action="#" method="post" enctype="multipart/form-data">
+        <div class="row">
+          <div class="col">
+            <label for="name">Имя пользователя</label>
+            <input id="name" type="text" name="name" placeholder="Александр">
+          </div>
+          <div class="col">
+            <label for="email">E-mail для обратной связи</label>
+            <input id="email" type="email" name="email"  placeholder="user@gmail.com">
+          </div>
+        </div>
+
+        <label for="type">Тип исправления </label>
+        <select id="type" name="type" required>
+          <option value="">— Выберите —</option>
+          <option value="info">Неправильная информация</option>
+          <option value="photo">Плохое фото</option>
+          <option value="contact">Неактуальные контакты</option>
+          <option value="other">Другое</option>
+        </select>
+
+        <label for="text">Описание предлагаемого исправления</label>
+        <textarea id="text" name="text" rows="4"  placeholder="напиши сюда что то..."></textarea>
+
+        <label for="file">Подтверждающее фото</label>
+        <input id="file" type="file" name="file" accept="image/*">
+
+        <label class="check">
+          <input type="checkbox" name="agree" required>
+          <span>Согласен на обработку персональных данных</span>
+        </label>
+
+        <button class="btn" type="submit">Отправить</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

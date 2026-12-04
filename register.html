@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Регистрация — Открой Оренбуржье</title>
+    <link rel="stylesheet" href="css/reg.css">
+</head>
+
+<body class="register-page">
+
+    <header class="nav">
+        <div class="box nav-in">
+            <a class="logo" href="index.html">
+                <img src="img/var.jpg" alt="Логотип">
+                <span>Открой Оренбуржье</span>
+            </a>
+
+            <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false">☰</button>
+
+
+            <nav class="menu" id="menu">
+                <a href="index.html">Главная страница</a>
+                <a class="active" href="register.html">Регистрация</a>
+                <a href="login.html">Войти</a>
+                <a href="profile.html">Личный кабинет</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="register-main">
+        <section class="register-card">
+            <h1>Регистрация</h1>
+            <p class="register-text">
+                Создайте аккаунт, чтобы добавлять достопримечательности и сохранять интересные места.
+            </p>
+
+            <form class="register-form" action="login.html" method="post">
+
+                <div class="field">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="user@gmail.com" required>
+                    <span class="msg msg--ok">Корректное заполнение данных</span>
+                </div>
+
+                <div class="field">
+                    <label for="lastname">Фамилия</label>
+                    <input type="text" id="lastname" name="lastname" placeholder="Коршев" required>
+                    <span class="msg msg--ok">Корректное заполнение данных</span>
+                </div>
+
+                <div class="field">
+                    <label for="firstname">Имя</label>
+                    <input type="text" id="firstname" name="firstname" placeholder="Александр" required>
+                    <span class="msg msg--ok">Корректное заполнение данных</span>
+                </div>
+
+                <div class="field">
+                    <label for="birthdate">Дата рождения</label>
+                    <input type="date" id="birthdate" name="birthdate">
+                </div>
+
+                <div class="field">
+                    <label for="phone">Номер телефона</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+7(900)228-69-67">
+                    <span class="msg msg--err">Некорректное заполнение данных</span>
+                </div>
+
+                <div class="field">
+                    <label for="password">Пароль</label>
+                    <input type="password" id="password" name="password" placeholder="******" minlength="6" required>
+                    <span class="msg msg--req">Заполните обязательное поле</span>
+                </div>
+
+                <div class="field">
+                    <label for="password2">Повтор пароля</label>
+                    <input type="password" id="password2" name="password2" placeholder="******" minlength="6" required>
+                    <span class="msg msg--err">Пароли должны совпадать</span>
+                </div>
+
+                <label class="check">
+                    <input type="checkbox" name="agreement" required>
+                    <span>Согласен на обработку персональных данных *</span>
+                </label>
+
+                <div class="actions">
+                    <button class="btn-main" type="submit">
+                        Зарегистрироваться
+                    </button>
+
+                    <a class="btn-second btn-small" href="login.html">
+                        Уже есть аккаунт
+                    </a>
+                </div>
+
+            </form>
+        </section>
+    </main>
+
+    <script>
+        const burger = document.getElementById("burger");
+        const menu = document.getElementById("menu");
+        burger.addEventListener("click", function () {
+            const isOpen = menu.classList.toggle("active");
+
+            burger.setAttribute("aria-expanded", isOpen);
+            burger.setAttribute(
+                "aria-label",
+                isOpen ? "Закрыть меню" : "Открыть меню"
+            );
+        });
+
+        menu.querySelectorAll("a").forEach(function (link) {
+            link.addEventListener("click", function () {
+                menu.classList.remove("active");
+                burger.setAttribute("aria-expanded", "false");
+                burger.setAttribute("aria-label", "Открыть меню");
+            });
+        });
+    </script>
+
+</body>
+
+</html>
